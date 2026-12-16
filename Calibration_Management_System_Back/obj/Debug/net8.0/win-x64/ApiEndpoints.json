@@ -1,0 +1,618 @@
+[
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.AuthController",
+    "Method": "ExchangeLaunchToken",
+    "RelativePath": "api/Auth/ExchangeLaunchToken",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Calibration_Management_System_Back.Controllers.LaunchTokenRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.AuthController",
+    "Method": "LocalLogin",
+    "RelativePath": "api/Auth/LocalLogin",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.CalibrationHistoryController",
+    "Method": "GetAll",
+    "RelativePath": "api/CalibrationHistory/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "plantCode",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.CalibrationPlanningController",
+    "Method": "Create",
+    "RelativePath": "api/CalibrationPlanning/Create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "plantCode",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "SrNo",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "CalibrationDate",
+        "Type": "System.Nullable\u00601[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "CalibrationType",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "CalibrationAgency",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "CertificateNo",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "CalibrationResult",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "CalibrationCost",
+        "Type": "System.Nullable\u00601[[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "NextDueDate",
+        "Type": "System.Nullable\u00601[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "Remarks",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "CertificateFile",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.CalibrationPlanningController",
+    "Method": "GetAll",
+    "RelativePath": "api/CalibrationPlanning/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "plantCode",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.CalibrationPlanningController",
+    "Method": "GetById",
+    "RelativePath": "api/CalibrationPlanning/GetById/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.CalibrationPlanningController",
+    "Method": "GetColumns",
+    "RelativePath": "api/CalibrationPlanning/GetColumnsCalibration",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.CalibrationPlanningController",
+    "Method": "Update",
+    "RelativePath": "api/CalibrationPlanning/Update/{id}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "plantCode",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "CalibrationDate",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "CalibrationType",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "CalibrationAgency",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "CertificateNo",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "CalibrationResult",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "CalibrationCost",
+        "Type": "System.Decimal",
+        "IsRequired": false
+      },
+      {
+        "Name": "NextDueDate",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "Remarks",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "CertificateFile",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.FMSController",
+    "Method": "GetPlantCodes",
+    "RelativePath": "api/FMS/GetPlantCodes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.InstrumentController",
+    "Method": "GetAll",
+    "RelativePath": "api/Instrument/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "plantCode",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.InstrumentController",
+    "Method": "GetByIdCode",
+    "RelativePath": "api/Instrument/GetByIdCode",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idCode",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.InstrumentController",
+    "Method": "GetColumnsInstrument",
+    "RelativePath": "api/Instrument/GetColumnsInstrument",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.InstrumentController",
+    "Method": "GetNextIdCode",
+    "RelativePath": "api/Instrument/GetNextIdCode",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "gaugeType",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.InstrumentController",
+    "Method": "Register",
+    "RelativePath": "api/Instrument/Register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Calibration_Management_System_Back.Models.DTOs.Instrument.InstrumentCreateDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.InstrumentController",
+    "Method": "Scrap",
+    "RelativePath": "api/Instrument/Scrap",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Calibration_Management_System_Back.Models.DTOs.Instrument.InstrumentScrapDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.InstrumentController",
+    "Method": "Update",
+    "RelativePath": "api/Instrument/Update/{plantCode}/{srNo}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "plantCode",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "srNo",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "Calibration_Management_System_Back.Models.DTOs.Instrument.InstrumentUpdateDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.MasterController",
+    "Method": "Activate",
+    "RelativePath": "api/Master/Activate/{id}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.MasterController",
+    "Method": "Add",
+    "RelativePath": "api/Master/Add",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "master",
+        "Type": "Calibration_Management_System_Back.Model.Entities.Master",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.MasterController",
+    "Method": "Delete",
+    "RelativePath": "api/Master/Delete/{id}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.MasterController",
+    "Method": "GetDepartment",
+    "RelativePath": "api/Master/Department",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.MasterController",
+    "Method": "GetGaugeTypes",
+    "RelativePath": "api/Master/GaugeTypes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.MasterController",
+    "Method": "GetAll",
+    "RelativePath": "api/Master/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.MasterController",
+    "Method": "GetDepartmentsWithIds",
+    "RelativePath": "api/Master/GetDepartmentsWithIds",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.MasterController",
+    "Method": "GetInstrumentTypes",
+    "RelativePath": "api/Master/GetInstrumentTypes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.MasterController",
+    "Method": "GetLocationsWithIds",
+    "RelativePath": "api/Master/GetLocationsWithIds",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "department",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.MasterController",
+    "Method": "GetLocation",
+    "RelativePath": "api/Master/Locations",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.MasterController",
+    "Method": "GetMakes",
+    "RelativePath": "api/Master/Makes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.MasterController",
+    "Method": "GetSubLocations",
+    "RelativePath": "api/Master/SubLocations",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "department",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.MasterController",
+    "Method": "Update",
+    "RelativePath": "api/Master/Update/{id}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "Calibration_Management_System_Back.Model.Entities.Master",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.ReportsController",
+    "Method": "GetCombinedInstrumentReport",
+    "RelativePath": "api/Reports/CombinedInstrumentReport",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "plantCode",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "result",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "fromDate",
+        "Type": "System.Nullable\u00601[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "toDate",
+        "Type": "System.Nullable\u00601[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "search",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.ReportsController",
+    "Method": "GetInstrumentCalibrationRegister",
+    "RelativePath": "api/Reports/InstrumentCalibrationRegister",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "plantCode",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "result",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "fromDate",
+        "Type": "System.Nullable\u00601[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "toDate",
+        "Type": "System.Nullable\u00601[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "search",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.ReportsController",
+    "Method": "GetScrapReport",
+    "RelativePath": "api/Reports/ScrapReport",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "plantCode",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "fromDate",
+        "Type": "System.Nullable\u00601[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "toDate",
+        "Type": "System.Nullable\u00601[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "search",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

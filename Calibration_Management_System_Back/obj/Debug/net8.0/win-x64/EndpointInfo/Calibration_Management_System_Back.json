@@ -1,0 +1,1257 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "Calibration_Management_System_Back",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/Auth/ExchangeLaunchToken": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LaunchTokenRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LaunchTokenRequest"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/LaunchTokenRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Auth/LocalLogin": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/CalibrationHistory/GetAll": {
+      "get": {
+        "tags": [
+          "CalibrationHistory"
+        ],
+        "parameters": [
+          {
+            "name": "plantCode",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/CalibrationPlanning/GetAll": {
+      "get": {
+        "tags": [
+          "CalibrationPlanning"
+        ],
+        "parameters": [
+          {
+            "name": "plantCode",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/CalibrationPlanning/GetById/{id}": {
+      "get": {
+        "tags": [
+          "CalibrationPlanning"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/CalibrationPlanning/Create": {
+      "post": {
+        "tags": [
+          "CalibrationPlanning"
+        ],
+        "parameters": [
+          {
+            "name": "plantCode",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "required": [
+                  "CalibrationAgency",
+                  "CalibrationDate",
+                  "CalibrationResult",
+                  "CalibrationType",
+                  "CertificateFile",
+                  "CertificateNo",
+                  "NextDueDate",
+                  "SrNo"
+                ],
+                "type": "object",
+                "properties": {
+                  "SrNo": {
+                    "maxLength": 30,
+                    "type": "string"
+                  },
+                  "CalibrationDate": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "CalibrationType": {
+                    "maxLength": 30,
+                    "type": "string"
+                  },
+                  "CalibrationAgency": {
+                    "maxLength": 200,
+                    "type": "string"
+                  },
+                  "CertificateNo": {
+                    "maxLength": 100,
+                    "type": "string"
+                  },
+                  "CalibrationResult": {
+                    "maxLength": 20,
+                    "type": "string"
+                  },
+                  "CalibrationCost": {
+                    "minimum": 0,
+                    "type": "number",
+                    "format": "double"
+                  },
+                  "NextDueDate": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "Remarks": {
+                    "maxLength": 500,
+                    "type": "string"
+                  },
+                  "CertificateFile": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "SrNo": {
+                  "style": "form"
+                },
+                "CalibrationDate": {
+                  "style": "form"
+                },
+                "CalibrationType": {
+                  "style": "form"
+                },
+                "CalibrationAgency": {
+                  "style": "form"
+                },
+                "CertificateNo": {
+                  "style": "form"
+                },
+                "CalibrationResult": {
+                  "style": "form"
+                },
+                "CalibrationCost": {
+                  "style": "form"
+                },
+                "NextDueDate": {
+                  "style": "form"
+                },
+                "Remarks": {
+                  "style": "form"
+                },
+                "CertificateFile": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/CalibrationPlanning/Update/{id}": {
+      "post": {
+        "tags": [
+          "CalibrationPlanning"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "plantCode",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "required": [
+                  "CalibrationAgency",
+                  "CalibrationDate",
+                  "CalibrationResult",
+                  "CalibrationType",
+                  "CertificateNo",
+                  "NextDueDate"
+                ],
+                "type": "object",
+                "properties": {
+                  "CalibrationDate": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "CalibrationType": {
+                    "maxLength": 30,
+                    "type": "string"
+                  },
+                  "CalibrationAgency": {
+                    "maxLength": 200,
+                    "type": "string"
+                  },
+                  "CertificateNo": {
+                    "maxLength": 100,
+                    "type": "string"
+                  },
+                  "CalibrationResult": {
+                    "maxLength": 20,
+                    "type": "string"
+                  },
+                  "CalibrationCost": {
+                    "minimum": 0,
+                    "type": "number",
+                    "format": "double"
+                  },
+                  "NextDueDate": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "Remarks": {
+                    "maxLength": 500,
+                    "type": "string"
+                  },
+                  "CertificateFile": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "CalibrationDate": {
+                  "style": "form"
+                },
+                "CalibrationType": {
+                  "style": "form"
+                },
+                "CalibrationAgency": {
+                  "style": "form"
+                },
+                "CertificateNo": {
+                  "style": "form"
+                },
+                "CalibrationResult": {
+                  "style": "form"
+                },
+                "CalibrationCost": {
+                  "style": "form"
+                },
+                "NextDueDate": {
+                  "style": "form"
+                },
+                "Remarks": {
+                  "style": "form"
+                },
+                "CertificateFile": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/CalibrationPlanning/GetColumnsCalibration": {
+      "get": {
+        "tags": [
+          "CalibrationPlanning"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/FMS/GetPlantCodes": {
+      "get": {
+        "tags": [
+          "FMS"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Instrument/GetAll": {
+      "get": {
+        "tags": [
+          "Instrument"
+        ],
+        "parameters": [
+          {
+            "name": "plantCode",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Instrument/GetByIdCode": {
+      "get": {
+        "tags": [
+          "Instrument"
+        ],
+        "parameters": [
+          {
+            "name": "idCode",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Instrument/Register": {
+      "post": {
+        "tags": [
+          "Instrument"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/InstrumentCreateDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/InstrumentCreateDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/InstrumentCreateDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Instrument/Update/{plantCode}/{srNo}": {
+      "post": {
+        "tags": [
+          "Instrument"
+        ],
+        "parameters": [
+          {
+            "name": "plantCode",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "srNo",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/InstrumentUpdateDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/InstrumentUpdateDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/InstrumentUpdateDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Instrument/Scrap": {
+      "post": {
+        "tags": [
+          "Instrument"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/InstrumentScrapDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/InstrumentScrapDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/InstrumentScrapDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Instrument/GetColumnsInstrument": {
+      "get": {
+        "tags": [
+          "Instrument"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Instrument/GetNextIdCode": {
+      "get": {
+        "tags": [
+          "Instrument"
+        ],
+        "parameters": [
+          {
+            "name": "gaugeType",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Master/GaugeTypes": {
+      "get": {
+        "tags": [
+          "Master"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Master/Department": {
+      "get": {
+        "tags": [
+          "Master"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Master/Locations": {
+      "get": {
+        "tags": [
+          "Master"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Master/SubLocations": {
+      "get": {
+        "tags": [
+          "Master"
+        ],
+        "parameters": [
+          {
+            "name": "department",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Master/GetAll": {
+      "get": {
+        "tags": [
+          "Master"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Master/Add": {
+      "post": {
+        "tags": [
+          "Master"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Master"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Master"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Master"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Master/Update/{id}": {
+      "post": {
+        "tags": [
+          "Master"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Master"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Master"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Master"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Master/Delete/{id}": {
+      "post": {
+        "tags": [
+          "Master"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Master/Activate/{id}": {
+      "post": {
+        "tags": [
+          "Master"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Master/GetInstrumentTypes": {
+      "get": {
+        "tags": [
+          "Master"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Master/GetDepartmentsWithIds": {
+      "get": {
+        "tags": [
+          "Master"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Master/GetLocationsWithIds": {
+      "get": {
+        "tags": [
+          "Master"
+        ],
+        "parameters": [
+          {
+            "name": "department",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Master/Makes": {
+      "get": {
+        "tags": [
+          "Master"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Reports/InstrumentCalibrationRegister": {
+      "get": {
+        "tags": [
+          "Reports"
+        ],
+        "parameters": [
+          {
+            "name": "plantCode",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "result",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "fromDate",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            }
+          },
+          {
+            "name": "toDate",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            }
+          },
+          {
+            "name": "search",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Reports/CombinedInstrumentReport": {
+      "get": {
+        "tags": [
+          "Reports"
+        ],
+        "parameters": [
+          {
+            "name": "plantCode",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "result",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "fromDate",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            }
+          },
+          {
+            "name": "toDate",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            }
+          },
+          {
+            "name": "search",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Reports/ScrapReport": {
+      "get": {
+        "tags": [
+          "Reports"
+        ],
+        "parameters": [
+          {
+            "name": "plantCode",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "fromDate",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            }
+          },
+          {
+            "name": "toDate",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            }
+          },
+          {
+            "name": "search",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "InstrumentCreateDto": {
+        "required": [
+          "description",
+          "instrumentType",
+          "plantCode"
+        ],
+        "type": "object",
+        "properties": {
+          "plantCode": {
+            "maxLength": 20,
+            "minLength": 1,
+            "type": "string"
+          },
+          "instrumentType": {
+            "maxLength": 50,
+            "minLength": 1,
+            "type": "string"
+          },
+          "description": {
+            "maxLength": 200,
+            "minLength": 1,
+            "type": "string"
+          },
+          "makeType": {
+            "maxLength": 150,
+            "type": "string",
+            "nullable": true
+          },
+          "modelNo": {
+            "maxLength": 150,
+            "type": "string",
+            "nullable": true
+          },
+          "serialNo": {
+            "type": "string",
+            "nullable": true
+          },
+          "range": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "leastCount": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "unit": {
+            "maxLength": 50,
+            "type": "string",
+            "nullable": true
+          },
+          "quantity": {
+            "maximum": 2147483647,
+            "minimum": 0,
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "department": {
+            "maxLength": 150,
+            "type": "string",
+            "nullable": true
+          },
+          "location": {
+            "maxLength": 150,
+            "type": "string",
+            "nullable": true
+          },
+          "sub_Location": {
+            "type": "string",
+            "nullable": true
+          },
+          "processRange": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "processTolerance": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "acceptanceCriteria": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "calibrationFrequency": {
+            "maxLength": 50,
+            "type": "string",
+            "nullable": true
+          },
+          "referenceStandard": {
+            "maxLength": 150,
+            "type": "string",
+            "nullable": true
+          },
+          "oldIDCode": {
+            "maxLength": 50,
+            "type": "string",
+            "nullable": true
+          },
+          "remarks": {
+            "maxLength": 250,
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "InstrumentScrapDto": {
+        "required": [
+          "plantCode",
+          "scrappedBy",
+          "scrapReason",
+          "srNo"
+        ],
+        "type": "object",
+        "properties": {
+          "plantCode": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "srNo": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "scrappedBy": {
+            "maxLength": 150,
+            "minLength": 1,
+            "type": "string"
+          },
+          "scrapReason": {
+            "maxLength": 500,
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "InstrumentUpdateDto": {
+        "required": [
+          "description",
+          "instrumentType",
+          "plantCode"
+        ],
+        "type": "object",
+        "properties": {
+          "plantCode": {
+            "maxLength": 20,
+            "minLength": 1,
+            "type": "string"
+          },
+          "instrumentType": {
+            "maxLength": 50,
+            "minLength": 1,
+            "type": "string"
+          },
+          "description": {
+            "maxLength": 200,
+            "minLength": 1,
+            "type": "string"
+          },
+          "makeType": {
+            "maxLength": 150,
+            "type": "string",
+            "nullable": true
+          },
+          "modelNo": {
+            "maxLength": 150,
+            "type": "string",
+            "nullable": true
+          },
+          "serialNo": {
+            "type": "string",
+            "nullable": true
+          },
+          "range": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "leastCount": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "unit": {
+            "maxLength": 50,
+            "type": "string",
+            "nullable": true
+          },
+          "quantity": {
+            "maximum": 2147483647,
+            "minimum": 0,
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "department": {
+            "maxLength": 150,
+            "type": "string",
+            "nullable": true
+          },
+          "location": {
+            "maxLength": 150,
+            "type": "string",
+            "nullable": true
+          },
+          "sub_Location": {
+            "type": "string",
+            "nullable": true
+          },
+          "processRange": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "processTolerance": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "acceptanceCriteria": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true
+          },
+          "calibrationFrequency": {
+            "maxLength": 50,
+            "type": "string",
+            "nullable": true
+          },
+          "referenceStandard": {
+            "maxLength": 150,
+            "type": "string",
+            "nullable": true
+          },
+          "oldIDCode": {
+            "maxLength": 50,
+            "type": "string",
+            "nullable": true
+          },
+          "remarks": {
+            "maxLength": 250,
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "LaunchTokenRequest": {
+        "type": "object",
+        "properties": {
+          "launchToken": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Master": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "instrumentType": {
+            "maxLength": 150,
+            "type": "string",
+            "nullable": true
+          },
+          "location": {
+            "maxLength": 150,
+            "type": "string",
+            "nullable": true
+          },
+          "department": {
+            "maxLength": 150,
+            "type": "string",
+            "nullable": true
+          },
+          "sub_Location": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "description": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "make": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "isActive": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

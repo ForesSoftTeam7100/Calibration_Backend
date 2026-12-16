@@ -1,0 +1,6 @@
+@Calibration_Management_System_Back_HostAddress = http://localhost:5247
+
+GET {{Calibration_Management_System_Back_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
