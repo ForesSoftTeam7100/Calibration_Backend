@@ -1,17 +1,19 @@
 
-# Visual Studio
+# Visual Studio files
 .vs/
-**/.vs/
+*.vsidx
 
-# Build folders
+# Build output
 bin/
 obj/
 
 # User-specific files
 *.user
 *.suo
-*.cache
 
 # Temporary files
 *.tmp
 *.log
+
+# Published output
+publish/

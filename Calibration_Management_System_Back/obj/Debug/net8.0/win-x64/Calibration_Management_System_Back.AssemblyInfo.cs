@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Calibration_Management_System_Back")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b8ac05d17769389c95087f93acfaa72df10707ff")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a9ec2733d3c06ae259e3e2fb219d549a36f27ea1")]
 [assembly: System.Reflection.AssemblyProductAttribute("Calibration_Management_System_Back")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Calibration_Management_System_Back")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

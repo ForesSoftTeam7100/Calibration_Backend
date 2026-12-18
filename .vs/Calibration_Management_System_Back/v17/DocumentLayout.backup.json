@@ -3,8 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\admin\\source\\repos\\Calibration_Management_System\\Calibration_Management_System_Back\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E17F4BD5-27D6-43A8-A134-F7737B1A014F}|Calibration_Management_System_Back\\Calibration_Management_System_Back.csproj|c:\\users\\admin\\source\\repos\\calibration_management_system\\calibration_management_system_back\\calibration_management_system_back\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E17F4BD5-27D6-43A8-A134-F7737B1A014F}|Calibration_Management_System_Back\\Calibration_Management_System_Back.csproj|solutionrelative:calibration_management_system_back\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E17F4BD5-27D6-43A8-A134-F7737B1A014F}|Calibration_Management_System_Back\\Calibration_Management_System_Back.csproj|c:\\users\\admin\\source\\repos\\calibration_management_system\\calibration_management_system_back\\calibration_management_system_back\\controllers\\instrumentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E17F4BD5-27D6-43A8-A134-F7737B1A014F}|Calibration_Management_System_Back\\Calibration_Management_System_Back.csproj|solutionrelative:calibration_management_system_back\\controllers\\instrumentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E17F4BD5-27D6-43A8-A134-F7737B1A014F}|Calibration_Management_System_Back\\Calibration_Management_System_Back.csproj|c:\\users\\admin\\source\\repos\\calibration_management_system\\calibration_management_system_back\\calibration_management_system_back\\repository\\instrumentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E17F4BD5-27D6-43A8-A134-F7737B1A014F}|Calibration_Management_System_Back\\Calibration_Management_System_Back.csproj|solutionrelative:calibration_management_system_back\\repository\\instrumentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E17F4BD5-27D6-43A8-A134-F7737B1A014F}|Calibration_Management_System_Back\\Calibration_Management_System_Back.csproj|c:\\users\\admin\\source\\repos\\calibration_management_system\\calibration_management_system_back\\calibration_management_system_back\\services\\instrumentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -13,6 +17,38 @@
     {
       "AbsoluteMoniker": "D:0:0:{E17F4BD5-27D6-43A8-A134-F7737B1A014F}|Calibration_Management_System_Back\\Calibration_Management_System_Back.csproj|c:\\users\\admin\\source\\repos\\calibration_management_system\\calibration_management_system_back\\calibration_management_system_back\\models\\dtos\\instrument\\instrumentcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E17F4BD5-27D6-43A8-A134-F7737B1A014F}|Calibration_Management_System_Back\\Calibration_Management_System_Back.csproj|solutionrelative:calibration_management_system_back\\models\\dtos\\instrument\\instrumentcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E17F4BD5-27D6-43A8-A134-F7737B1A014F}|Calibration_Management_System_Back\\Calibration_Management_System_Back.csproj|c:\\users\\admin\\source\\repos\\calibration_management_system\\calibration_management_system_back\\calibration_management_system_back\\models\\dtos\\instrument\\instrumentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E17F4BD5-27D6-43A8-A134-F7737B1A014F}|Calibration_Management_System_Back\\Calibration_Management_System_Back.csproj|solutionrelative:calibration_management_system_back\\models\\dtos\\instrument\\instrumentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E17F4BD5-27D6-43A8-A134-F7737B1A014F}|Calibration_Management_System_Back\\Calibration_Management_System_Back.csproj|c:\\users\\admin\\source\\repos\\calibration_management_system\\calibration_management_system_back\\calibration_management_system_back\\entities\\instrument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E17F4BD5-27D6-43A8-A134-F7737B1A014F}|Calibration_Management_System_Back\\Calibration_Management_System_Back.csproj|solutionrelative:calibration_management_system_back\\entities\\instrument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E17F4BD5-27D6-43A8-A134-F7737B1A014F}|Calibration_Management_System_Back\\Calibration_Management_System_Back.csproj|c:\\users\\admin\\source\\repos\\calibration_management_system\\calibration_management_system_back\\calibration_management_system_back\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E17F4BD5-27D6-43A8-A134-F7737B1A014F}|Calibration_Management_System_Back\\Calibration_Management_System_Back.csproj|solutionrelative:calibration_management_system_back\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E17F4BD5-27D6-43A8-A134-F7737B1A014F}|Calibration_Management_System_Back\\Calibration_Management_System_Back.csproj|c:\\users\\admin\\source\\repos\\calibration_management_system\\calibration_management_system_back\\calibration_management_system_back\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E17F4BD5-27D6-43A8-A134-F7737B1A014F}|Calibration_Management_System_Back\\Calibration_Management_System_Back.csproj|solutionrelative:calibration_management_system_back\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E17F4BD5-27D6-43A8-A134-F7737B1A014F}|Calibration_Management_System_Back\\Calibration_Management_System_Back.csproj|c:\\users\\admin\\source\\repos\\calibration_management_system\\calibration_management_system_back\\calibration_management_system_back\\migrations\\20261218040013_sublocation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E17F4BD5-27D6-43A8-A134-F7737B1A014F}|Calibration_Management_System_Back\\Calibration_Management_System_Back.csproj|solutionrelative:calibration_management_system_back\\migrations\\20261218040013_sublocation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E17F4BD5-27D6-43A8-A134-F7737B1A014F}|Calibration_Management_System_Back\\Calibration_Management_System_Back.csproj|c:\\users\\admin\\source\\repos\\calibration_management_system\\calibration_management_system_back\\calibration_management_system_back\\controllers\\mastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E17F4BD5-27D6-43A8-A134-F7737B1A014F}|Calibration_Management_System_Back\\Calibration_Management_System_Back.csproj|solutionrelative:calibration_management_system_back\\controllers\\mastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E17F4BD5-27D6-43A8-A134-F7737B1A014F}|Calibration_Management_System_Back\\Calibration_Management_System_Back.csproj|c:\\users\\admin\\source\\repos\\calibration_management_system\\calibration_management_system_back\\calibration_management_system_back\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E17F4BD5-27D6-43A8-A134-F7737B1A014F}|Calibration_Management_System_Back\\Calibration_Management_System_Back.csproj|solutionrelative:calibration_management_system_back\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E17F4BD5-27D6-43A8-A134-F7737B1A014F}|Calibration_Management_System_Back\\Calibration_Management_System_Back.csproj|c:\\users\\admin\\source\\repos\\calibration_management_system\\calibration_management_system_back\\calibration_management_system_back\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E17F4BD5-27D6-43A8-A134-F7737B1A014F}|Calibration_Management_System_Back\\Calibration_Management_System_Back.csproj|solutionrelative:calibration_management_system_back\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E17F4BD5-27D6-43A8-A134-F7737B1A014F}|Calibration_Management_System_Back\\Calibration_Management_System_Back.csproj|c:\\users\\admin\\source\\repos\\calibration_management_system\\calibration_management_system_back\\calibration_management_system_back\\models\\dtos\\calibrationhistoryresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -26,58 +62,172 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InstrumentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Calibration_Management_System\\Calibration_Management_System_Back\\Calibration_Management_System_Back\\Repository\\InstrumentRepository.cs",
+              "RelativeDocumentMoniker": "Calibration_Management_System_Back\\Repository\\InstrumentRepository.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\Calibration_Management_System\\Calibration_Management_System_Back\\Calibration_Management_System_Back\\Repository\\InstrumentRepository.cs",
+              "RelativeToolTip": "Calibration_Management_System_Back\\Repository\\InstrumentRepository.cs",
+              "ViewState": "AgIAABwBAAAAAAAAAAAkwJoBAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T05:33:08.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "InstrumentResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Calibration_Management_System\\Calibration_Management_System_Back\\Calibration_Management_System_Back\\Models\\DTOs\\Instrument\\InstrumentResponseDto.cs",
+              "RelativeDocumentMoniker": "Calibration_Management_System_Back\\Models\\DTOs\\Instrument\\InstrumentResponseDto.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\Calibration_Management_System\\Calibration_Management_System_Back\\Calibration_Management_System_Back\\Models\\DTOs\\Instrument\\InstrumentResponseDto.cs",
+              "RelativeToolTip": "Calibration_Management_System_Back\\Models\\DTOs\\Instrument\\InstrumentResponseDto.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAA8wDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T05:15:40.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Instrument.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Calibration_Management_System\\Calibration_Management_System_Back\\Calibration_Management_System_Back\\Entities\\Instrument.cs",
+              "RelativeDocumentMoniker": "Calibration_Management_System_Back\\Entities\\Instrument.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\Calibration_Management_System\\Calibration_Management_System_Back\\Calibration_Management_System_Back\\Entities\\Instrument.cs",
+              "RelativeToolTip": "Calibration_Management_System_Back\\Entities\\Instrument.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAkwE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T05:15:15.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "InstrumentController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Calibration_Management_System\\Calibration_Management_System_Back\\Calibration_Management_System_Back\\Controllers\\InstrumentController.cs",
+              "RelativeDocumentMoniker": "Calibration_Management_System_Back\\Controllers\\InstrumentController.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\Calibration_Management_System\\Calibration_Management_System_Back\\Calibration_Management_System_Back\\Controllers\\InstrumentController.cs",
+              "RelativeToolTip": "Calibration_Management_System_Back\\Controllers\\InstrumentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T05:13:10.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Calibration_Management_System\\Calibration_Management_System_Back\\Calibration_Management_System_Back\\Program.cs",
+              "RelativeDocumentMoniker": "Calibration_Management_System_Back\\Program.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\Calibration_Management_System\\Calibration_Management_System_Back\\Calibration_Management_System_Back\\Program.cs",
+              "RelativeToolTip": "Calibration_Management_System_Back\\Program.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAFYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T11:01:51.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Calibration_Management_System\\Calibration_Management_System_Back\\Calibration_Management_System_Back\\appsettings.json",
+              "RelativeDocumentMoniker": "Calibration_Management_System_Back\\appsettings.json",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\Calibration_Management_System\\Calibration_Management_System_Back\\Calibration_Management_System_Back\\appsettings.json",
+              "RelativeToolTip": "Calibration_Management_System_Back\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-16T11:01:39.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MasterController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Calibration_Management_System\\Calibration_Management_System_Back\\Calibration_Management_System_Back\\Controllers\\MasterController.cs",
+              "RelativeDocumentMoniker": "Calibration_Management_System_Back\\Controllers\\MasterController.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\Calibration_Management_System\\Calibration_Management_System_Back\\Calibration_Management_System_Back\\Controllers\\MasterController.cs",
+              "RelativeToolTip": "Calibration_Management_System_Back\\Controllers\\MasterController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwBgCAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T10:21:07.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ReportsController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Calibration_Management_System\\Calibration_Management_System_Back\\Calibration_Management_System_Back\\Controllers\\ReportsController.cs",
+              "RelativeDocumentMoniker": "Calibration_Management_System_Back\\Controllers\\ReportsController.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\Calibration_Management_System\\Calibration_Management_System_Back\\Calibration_Management_System_Back\\Controllers\\ReportsController.cs",
+              "RelativeToolTip": "Calibration_Management_System_Back\\Controllers\\ReportsController.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAIwAoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T10:19:56.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Calibration_Management_System\\Calibration_Management_System_Back\\Calibration_Management_System_Back\\Data\\AppDbContext.cs",
               "RelativeDocumentMoniker": "Calibration_Management_System_Back\\Data\\AppDbContext.cs",
               "ToolTip": "C:\\Users\\admin\\source\\repos\\Calibration_Management_System\\Calibration_Management_System_Back\\Calibration_Management_System_Back\\Data\\AppDbContext.cs",
               "RelativeToolTip": "Calibration_Management_System_Back\\Data\\AppDbContext.cs",
-              "ViewState": "AgIAAJkAAAAAAAAAAAAqwKEAAAAnAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-14T11:02:57.54Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-14T11:02:57.54Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 12,
               "Title": "CalibrationHistoryResponseDto.cs",
               "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Calibration_Management_System\\Calibration_Management_System_Back\\Calibration_Management_System_Back\\Models\\DTOs\\CalibrationHistoryResponseDto.cs",
               "RelativeDocumentMoniker": "Calibration_Management_System_Back\\Models\\DTOs\\CalibrationHistoryResponseDto.cs",
               "ToolTip": "C:\\Users\\admin\\source\\repos\\Calibration_Management_System\\Calibration_Management_System_Back\\Calibration_Management_System_Back\\Models\\DTOs\\CalibrationHistoryResponseDto.cs",
               "RelativeToolTip": "Calibration_Management_System_Back\\Models\\DTOs\\CalibrationHistoryResponseDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA1AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-16T04:37:26.434Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-16T04:37:26.434Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "InstrumentCreateDto.cs",
               "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Calibration_Management_System\\Calibration_Management_System_Back\\Calibration_Management_System_Back\\Models\\DTOs\\Instrument\\InstrumentCreateDto.cs",
               "RelativeDocumentMoniker": "Calibration_Management_System_Back\\Models\\DTOs\\Instrument\\InstrumentCreateDto.cs",
               "ToolTip": "C:\\Users\\admin\\source\\repos\\Calibration_Management_System\\Calibration_Management_System_Back\\Calibration_Management_System_Back\\Models\\DTOs\\Instrument\\InstrumentCreateDto.cs",
               "RelativeToolTip": "Calibration_Management_System_Back\\Models\\DTOs\\Instrument\\InstrumentCreateDto.cs",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAmwCUAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAADQAAAAAAAAAAAA3wEIAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T04:23:32.767Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "InstrumentService.cs",
               "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Calibration_Management_System\\Calibration_Management_System_Back\\Calibration_Management_System_Back\\Services\\InstrumentService.cs",
               "RelativeDocumentMoniker": "Calibration_Management_System_Back\\Services\\InstrumentService.cs",
               "ToolTip": "C:\\Users\\admin\\source\\repos\\Calibration_Management_System\\Calibration_Management_System_Back\\Calibration_Management_System_Back\\Services\\InstrumentService.cs",
               "RelativeToolTip": "Calibration_Management_System_Back\\Services\\InstrumentService.cs",
-              "ViewState": "AgIAADsBAAAAAAAAAAAuwEYBAAAvAAAAAAAAAA==",
+              "ViewState": "AgIAAFQBAAAAAAAAAAAiwGkBAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-15T11:46:49.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20261218040013_SubLocation.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Calibration_Management_System\\Calibration_Management_System_Back\\Calibration_Management_System_Back\\Migrations\\20261218040013_SubLocation.cs",
+              "RelativeDocumentMoniker": "Calibration_Management_System_Back\\Migrations\\20261218040013_SubLocation.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\Calibration_Management_System\\Calibration_Management_System_Back\\Calibration_Management_System_Back\\Migrations\\20261218040013_SubLocation.cs",
+              "RelativeToolTip": "Calibration_Management_System_Back\\Migrations\\20261218040013_SubLocation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T04:00:14.406Z",
               "EditorCaption": ""
             }
           ]
