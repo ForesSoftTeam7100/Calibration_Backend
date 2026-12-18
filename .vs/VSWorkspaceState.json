@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Calibration_Management_System_Back",
+    "\\Calibration_Management_System_Back\\Models",
+    "\\Calibration_Management_System_Back\\Models\\DTOs",
+    "\\Calibration_Management_System_Back\\Models\\DTOs\\Report",
+    "\\Calibration_Management_System_Back\\Repository"
+  ],
+  "SelectedNode": "\\Calibration_Management_System_Back\\Models\\DTOs\\CalibrationHistoryResponseDto.cs",
+  "PreviewInSolutionExplorer": false
+}

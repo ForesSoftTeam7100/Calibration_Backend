@@ -88,7 +88,7 @@ builder.Services.AddCors(options =>
     options.AddPolicy("AllowReactApp", policy =>
     {
        policy.WithOrigins("http://localhost:5173")
-     //  policy.WithOrigins("http://192.168.20.70:45")
+       //policy.WithOrigins("http://192.168.20.70:45")
               .AllowAnyHeader()
               .AllowAnyMethod();
     });

@@ -7,7 +7,7 @@ using Microsoft.EntityFrameworkCore;
 
 namespace Calibration_Management_System_Back.Controllers
 {
-    //[Authorize]
+    [Authorize]
     [Route("api/[controller]")]
     [ApiController]
     public class MasterController : ControllerBase
@@ -552,5 +552,6 @@ namespace Calibration_Management_System_Back.Controllers
 
             return Ok(makes);
         }
+
     }
 }

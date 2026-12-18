@@ -6,7 +6,7 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace Calibration_Management_System_Back.Controllers
 {
-    //[Authorize]
+    [Authorize]
     [Route("api/[controller]")]
     [ApiController]
     public class ReportsController : ControllerBase
