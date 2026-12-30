@@ -6,7 +6,7 @@ using Microsoft.EntityFrameworkCore.Migrations;
 namespace Calibration_Management_System_Back.Migrations
 {
     /// <inheritdoc />
-    public partial class FirstMigration : Migration
+    public partial class Firstmigration : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
@@ -54,6 +54,7 @@ namespace Calibration_Management_System_Back.Migrations
                     Quantity = table.Column<int>(type: "int", nullable: true),
                     Department = table.Column<string>(type: "nvarchar(150)", maxLength: 150, nullable: true),
                     Location = table.Column<string>(type: "nvarchar(150)", maxLength: 150, nullable: true),
+                    Sub_Location = table.Column<string>(type: "nvarchar(max)", nullable: true),
                     ProcessRange = table.Column<string>(type: "nvarchar(100)", maxLength: 100, nullable: true),
                     ProcessTolerance = table.Column<string>(type: "nvarchar(100)", maxLength: 100, nullable: true),
                     AcceptanceCriteria = table.Column<string>(type: "nvarchar(200)", maxLength: 200, nullable: true),
@@ -87,6 +88,7 @@ namespace Calibration_Management_System_Back.Migrations
                     Quantity = table.Column<int>(type: "int", nullable: true),
                     Department = table.Column<string>(type: "nvarchar(150)", maxLength: 150, nullable: true),
                     Location = table.Column<string>(type: "nvarchar(150)", maxLength: 150, nullable: true),
+                    Sub_Location = table.Column<string>(type: "nvarchar(max)", nullable: true),
                     ProcessRange = table.Column<string>(type: "nvarchar(100)", maxLength: 100, nullable: true),
                     ProcessTolerance = table.Column<string>(type: "nvarchar(100)", maxLength: 100, nullable: true),
                     AcceptanceCriteria = table.Column<string>(type: "nvarchar(200)", maxLength: 200, nullable: true),
@@ -104,6 +106,24 @@ namespace Calibration_Management_System_Back.Migrations
                 });
 
             migrationBuilder.CreateTable(
+                name: "InstrumentTransfers",
+                columns: table => new
+                {
+                    TransferId = table.Column<int>(type: "int", nullable: false)
+                        .Annotation("SqlServer:Identity", "1, 1"),
+                    IdCode = table.Column<string>(type: "nvarchar(50)", maxLength: 50, nullable: false),
+                    FromPlantCode = table.Column<string>(type: "nvarchar(20)", maxLength: 20, nullable: false),
+                    ToPlantCode = table.Column<string>(type: "nvarchar(20)", maxLength: 20, nullable: false),
+                    TransferredBy = table.Column<string>(type: "nvarchar(50)", maxLength: 50, nullable: false),
+                    Remarks = table.Column<string>(type: "nvarchar(250)", maxLength: 250, nullable: true),
+                    TransferDate = table.Column<DateTime>(type: "datetime2", nullable: false)
+                },
+                constraints: table =>
+                {
+                    table.PrimaryKey("PK_InstrumentTransfers", x => x.TransferId);
+                });
+
+            migrationBuilder.CreateTable(
                 name: "Master",
                 columns: table => new
                 {
@@ -112,7 +132,9 @@ namespace Calibration_Management_System_Back.Migrations
                     InstrumentType = table.Column<string>(type: "nvarchar(150)", maxLength: 150, nullable: true),
                     Location = table.Column<string>(type: "nvarchar(150)", maxLength: 150, nullable: true),
                     Department = table.Column<string>(type: "nvarchar(150)", maxLength: 150, nullable: true),
+                    Sub_Location = table.Column<string>(type: "nvarchar(150)", maxLength: 150, nullable: true),
                     Description = table.Column<string>(type: "nvarchar(100)", maxLength: 100, nullable: true),
+                    Make = table.Column<string>(type: "nvarchar(100)", maxLength: 100, nullable: true),
                     IsActive = table.Column<bool>(type: "bit", nullable: false)
                 },
                 constraints: table =>
@@ -159,6 +181,9 @@ namespace Calibration_Management_System_Back.Migrations
 
             migrationBuilder.DropTable(
                 name: "InstrumentScrap");
+
+            migrationBuilder.DropTable(
+                name: "InstrumentTransfers");
 
             migrationBuilder.DropTable(
                 name: "Master");

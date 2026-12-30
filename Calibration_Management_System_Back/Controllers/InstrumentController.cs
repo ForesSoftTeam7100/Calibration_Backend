@@ -1,12 +1,13 @@
 ﻿
 using Calibration_Management_System_Back.Interface.IServices;
 using Calibration_Management_System_Back.Models.DTOs.Instrument;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+using System.ComponentModel.DataAnnotations;
 using System.Reflection;
 using System.Text.Json;
-using System.ComponentModel.DataAnnotations;
 using System.Text.RegularExpressions;
-using Microsoft.AspNetCore.Authorization;
 
 namespace Calibration_Management_System_Back.Controllers
 {
@@ -342,6 +343,41 @@ namespace Calibration_Management_System_Back.Controllers
                 });
             }
         }
-      
+        // GET: api/Instrument/GetIdCodes?plantCode=7000
+        [HttpGet]
+        public async Task<IActionResult> GetIdCodes(
+            [FromQuery] string plantCode)
+        {
+            try
+            {
+                var result = await _service.GetIdCodesAsync(plantCode);
+
+                return Ok(new
+                {
+                    success = true,
+                    message = "Instrument IdCodes fetched successfully.",
+                    data = result
+                });
+            }
+            catch (ArgumentException ex)
+            {
+                return BadRequest(new
+                {
+                    success = false,
+                    message = ex.Message
+                });
+            }
+            catch (Exception ex)
+            {
+                _logger.LogError(ex, "Error fetching instrument IdCodes.");
+
+                return StatusCode(500, new
+                {
+                    success = false,
+                    message = "Unable to fetch instrument IdCodes."
+                });
+            }
+        }
+
     }
 }

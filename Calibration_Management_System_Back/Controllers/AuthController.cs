@@ -106,7 +106,8 @@ namespace Calibration_Management_System_Back.Controllers
             "Master",
             "Registration",
             "Add_Calibration",
-            "Report"
+            "Report",
+             "Transfer_Item"
         };
 
                 var permissions = new Dictionary<string, bool>();
@@ -227,8 +228,9 @@ namespace Calibration_Management_System_Back.Controllers
 
             // Development user details
             string empCode = "550";
-            string plantCode = "7100";
+            string plantCode = "7200";
             string userName = "Local Developer";
+
             bool isSuperAdmin = true;
 
             var claims = new[]
@@ -274,7 +276,8 @@ namespace Calibration_Management_System_Back.Controllers
         { "Master", true },
         { "Registration", true },
         { "Add_Calibration", true },
-        { "Report", true }
+        { "Report", true },
+        { "Transfer_Item", true }
     }
             });
         }

@@ -42,6 +42,22 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.CalibrationHistoryController",
+    "Method": "GetAllRecords",
+    "RelativePath": "api/CalibrationHistory/GetHistoryReport",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "plantCode",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "Calibration_Management_System_Back.Controllers.CalibrationPlanningController",
     "Method": "Create",
     "RelativePath": "api/CalibrationPlanning/Create",
@@ -269,6 +285,22 @@
   },
   {
     "ContainingType": "Calibration_Management_System_Back.Controllers.InstrumentController",
+    "Method": "GetIdCodes",
+    "RelativePath": "api/Instrument/GetIdCodes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "plantCode",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.InstrumentController",
     "Method": "GetNextIdCode",
     "RelativePath": "api/Instrument/GetNextIdCode",
     "HttpMethod": "GET",
@@ -336,6 +368,64 @@
       {
         "Name": "dto",
         "Type": "Calibration_Management_System_Back.Models.DTOs.Instrument.InstrumentUpdateDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.InstrumentTransferController",
+    "Method": "GetDestinationPlants",
+    "RelativePath": "api/InstrumentTransfer/GetDestinationPlants",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.InstrumentTransferController",
+    "Method": "GetTransferableInstruments",
+    "RelativePath": "api/InstrumentTransfer/GetTransferableInstruments",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "plantCode",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.InstrumentTransferController",
+    "Method": "GetTransferHistory",
+    "RelativePath": "api/InstrumentTransfer/GetTransferHistory",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "plantCode",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Calibration_Management_System_Back.Controllers.InstrumentTransferController",
+    "Method": "Transfer",
+    "RelativePath": "api/InstrumentTransfer/Transfer",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Calibration_Management_System_Back.Models.DTOs.Instrument.InstrumentTransferDto",
         "IsRequired": true
       }
     ],

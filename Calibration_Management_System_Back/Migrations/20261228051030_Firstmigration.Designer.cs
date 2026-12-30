@@ -12,8 +12,8 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 namespace Calibration_Management_System_Back.Migrations
 {
     [DbContext(typeof(AppDbContext))]
-    [Migration("20261215052154_AddSublocation")]
-    partial class AddSublocation
+    [Migration("20261228051030_Firstmigration")]
+    partial class Firstmigration
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -322,6 +322,46 @@ namespace Calibration_Management_System_Back.Migrations
                     b.ToTable("InstrumentScrap");
                 });
 
+            modelBuilder.Entity("Calibration_Management_System_Back.Model.Entities.InstrumentTransfer", b =>
+                {
+                    b.Property<int>("TransferId")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("TransferId"));
+
+                    b.Property<string>("FromPlantCode")
+                        .IsRequired()
+                        .HasMaxLength(20)
+                        .HasColumnType("nvarchar(20)");
+
+                    b.Property<string>("IdCode")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("nvarchar(50)");
+
+                    b.Property<string>("Remarks")
+                        .HasMaxLength(250)
+                        .HasColumnType("nvarchar(250)");
+
+                    b.Property<string>("ToPlantCode")
+                        .IsRequired()
+                        .HasMaxLength(20)
+                        .HasColumnType("nvarchar(20)");
+
+                    b.Property<DateTime>("TransferDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("TransferredBy")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("nvarchar(50)");
+
+                    b.HasKey("TransferId");
+
+                    b.ToTable("InstrumentTransfers");
+                });
+
             modelBuilder.Entity("Calibration_Management_System_Back.Model.Entities.Master", b =>
                 {
                     b.Property<int>("Id")
@@ -348,6 +388,10 @@ namespace Calibration_Management_System_Back.Migrations
                     b.Property<string>("Location")
                         .HasMaxLength(150)
                         .HasColumnType("nvarchar(150)");
+
+                    b.Property<string>("Make")
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
 
                     b.Property<string>("Sub_Location")
                         .HasMaxLength(150)

@@ -1,19 +1,12 @@
-
-# Visual Studio files
+# Visual Studio
 .vs/
+*.suo
+*.user
 *.vsidx
 
 # Build output
 bin/
 obj/
 
-# User-specific files
-*.user
-*.suo
-
-# Temporary files
-*.tmp
-*.log
-
-# Published output
+# Publish output
 publish/
