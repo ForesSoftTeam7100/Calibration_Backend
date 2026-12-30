@@ -8,7 +8,7 @@
         public string PlantCode { get; set; } = string.Empty;
         public string IdCode { get; set; } = string.Empty;
 
-
+        public string? OldIDCode { get; set; }
         public string InstrumentType { get; set; } = string.Empty;
 
         public string Description { get; set; } = string.Empty;
@@ -43,7 +43,7 @@
 
         public string? Remarks { get; set; }
 
-        public string? OldIDCode { get; set; }
+       
 
         public DateTime CreatedAt { get; set; }
     }

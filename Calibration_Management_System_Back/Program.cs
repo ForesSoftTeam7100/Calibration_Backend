@@ -63,6 +63,14 @@ builder.Services.AddScoped<IMasterService, MasterService>();
 // Reports Dependency Injection
 builder.Services.AddScoped<IReportsRepository, ReportsRepository>();
 builder.Services.AddScoped<IReportsService, ReportsService>();
+// Instrument Transfer Dependency Injection
+builder.Services.AddScoped<
+    IInstrumentTransferRepository,
+    InstrumentTransferRepository>();
+
+builder.Services.AddScoped<
+    IInstrumentTransferService,
+    InstrumentTransferService>();
 
 // JWT Authentication
 builder.Services

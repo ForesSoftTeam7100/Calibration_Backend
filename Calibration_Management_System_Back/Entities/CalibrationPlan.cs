@@ -22,9 +22,7 @@ namespace Calibration_Management_System_Back.Model.Entities
         [Column(TypeName = "date")]
         public DateTime CalibrationDate { get; set; }
 
-        [Required, MaxLength(30)]
-        public string CalibrationType { get; set; } = "External";
-
+        
         [Required, MaxLength(200)]
         public string CalibrationAgency { get; set; } = string.Empty;
 
@@ -49,5 +47,9 @@ namespace Calibration_Management_System_Back.Model.Entities
 
         [Column(TypeName = "date")]
         public DateTime CreatedAt { get; set; } = DateTime.Today;
+        [Required]
+        [MaxLength(30)]
+        public string? CalibrationType { get; set; } = "External";
+
     }
 }

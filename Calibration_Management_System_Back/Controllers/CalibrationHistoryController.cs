@@ -41,5 +41,31 @@ namespace Calibration_Management_System_Back.Controllers
                 return StatusCode(500, "Error fetching calibration history.");
             }
         }
+
+        [HttpGet("GetHistoryReport")]
+        public async Task<IActionResult> GetAllRecords([FromQuery] string plantCode)
+        {
+            try
+            {
+                if (string.IsNullOrWhiteSpace(plantCode))
+                {
+                    return BadRequest("Plant code is required.");
+                }
+
+                var result = await _service.GetAllHistoryRecordsAsync(plantCode);
+
+                return Ok(result);
+            }
+            catch (Exception ex)
+            {
+                _logger.LogError(
+                    ex,
+                    "Error fetching all calibration records for Plant {PlantCode}",
+                    plantCode
+                );
+
+                return StatusCode(500, "Error fetching all calibration records.");
+            }
+        }
     }
 }

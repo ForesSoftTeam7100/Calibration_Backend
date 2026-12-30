@@ -34,5 +34,6 @@ namespace Calibration_Management_System_Back.Repository
                 .ThenByDescending(x => x.CalibrationPlanId)
                 .ToListAsync();
         }
+       
     }
 }

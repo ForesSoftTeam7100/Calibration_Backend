@@ -20,6 +20,8 @@ namespace Calibration_Management_System_Back.Data
 
         public DbSet<Master> Masters { get; set; }
 
+        public DbSet<InstrumentTransfer> InstrumentTransfers { get; set; }
+
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             base.OnModelCreating(modelBuilder);
@@ -170,6 +172,36 @@ namespace Calibration_Management_System_Back.Data
                 entity.Property(m => m.InstrumentType)
                     .HasMaxLength(150);
             });
+            modelBuilder.Entity<InstrumentTransfer>(entity =>
+            {
+                entity.HasKey(x => x.TransferId);
+
+                entity.Property(x => x.IdCode)
+                    .HasMaxLength(50)
+                    .IsRequired();
+
+                entity.Property(x => x.FromPlantCode)
+                    .HasMaxLength(20)
+                    .IsRequired();
+
+                entity.Property(x => x.ToPlantCode)
+                    .HasMaxLength(20)
+                    .IsRequired();
+
+                entity.Property(x => x.TransferredBy)
+                    .HasMaxLength(50)
+                    .IsRequired();
+
+                entity.Property(x => x.Remarks)
+                    .HasMaxLength(250);
+            });
+
+
+
+            
+
         }
+
+
     }
 }
